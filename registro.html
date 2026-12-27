@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - Cursalia</title>
+    <link rel="stylesheet" href="estilos/estilosRegistro.css">
+</head>
+<body>
+    <div class="contenedor-registro">
+        <h2>Registro de Usuario</h2>
+        <div class="pestanas">
+            <button class="pestanas-enlace activo">Información Personal</button>
+            <button class="pestanas-enlace">Información de Contacto</button>
+            <button class="pestanas-enlace">Otros Datos</button>
+        </div>
+
+        <form id="formulario" action="registro.php" method="post" enctype="multipart/form-data">
+            <div id="personal" class="contenido-pestanas activo">
+                <div class="grupo-input">
+                    <label for="nombre">Nombre*:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                <div class="grupo-input">
+                    <label for="apellidos">Apellidos*:</label>
+                    <input type="text" id="apellidos" name="apellidos" required>
+                </div>
+                <div class="grupo-input">
+                    <label for="contrasena">Contraseña*:</label>
+                    <input type="password" id="contrasena" placeholder="Debe contener al menos 8 caracteres, mayusculas, minusculas, caracteres especiales y numeros" name="contrasena" required>
+                </div>
+                <div class="grupo-input">
+                    <label for="correo">Correo electrónico*:</label>
+                    <input type="email" id="correo" name="correo" required>
+                </div>
+                <div class="grupo-input">
+                    <label for="fecha_nacimiento">Fecha de Nacimiento*:</label>
+                    <input type="date" id="fecha_nacimiento" name="fecha_nacimiento" required>
+                </div>
+                <div class="grupo-input">
+                    <label for="genero">Género:</label>
+                    <select id="genero" name="genero" required>
+                        <option value="masculino">Masculino</option>
+                        <option value="femenino">Femenino</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div id="contacto" class="contenido-pestanas">
+                <div class="grupo-input">
+                    <label for="telefono">Teléfono*:</label>
+                    <input type="tel" id="telefono" name="telefono" required>
+                </div>
+                <div class="grupo-input">
+                    <label for="direccion">Dirección*:</label>
+                    <input type="text" id="direccion" name="direccion" required>
+                </div>
+                <div class="grupo-input">
+                    <label for="ciudad">Ciudad*:</label>
+                    <input type="text" id="ciudad" name="ciudad" required>
+                </div>
+                <div class="grupo-input">
+                    <label for="codigo_postal">Código Postal*:</label>
+                    <input type="text" id="codigo_postal" name="codigo_postal" required>
+                </div>
+                <div class="grupo-input">
+                    <label for="pais">País*:</label>
+                    <input type="text" id="pais" name="pais" required>
+                </div>
+            </div>
+            
+            <div id="otros" class="contenido-pestanas">
+                <div class="grupo-input">
+                    <label for="foto">Foto de Perfil:</label>
+                    <input type="file" id="foto" name="foto" accept="image/*" required>
+                </div>
+                <div class="grupo-input">
+                    <label for="biografia">Biografía:</label>
+                    <textarea id="biografia" name="biografia" rows="4" required></textarea>
+                </div>
+            </div>
+
+            <p id="mensaje"></p>
+            
+            <div style="overflow:auto;">
+                <div style="float:right;">
+                    <button type="button" id="btnAnterior" onclick="avanzarPestana(-1)">Anterior</button>
+                    <button type="button" id="btnSiguiente" onclick="avanzarPestana(1)">Siguiente</button>
+                </div>
+            </div>
+        </form>
+        <p>¿Ya tengo cuenta? <a href="login.html">Iniciar sesión</a></p>
+    </div>
+
+    <script src="scripts/registroScript.js"></script>
+</body>
+</html>

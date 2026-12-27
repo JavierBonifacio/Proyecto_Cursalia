@@ -1,0 +1,235 @@
+/* Estilos generales */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-image: linear-gradient(to bottom right, #d9e8fd, #b0d0f9);
+    color: #333;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+a {
+    color: #4a148c;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #311b92;
+}
+
+/* Estilos para el contenedor de cursos */
+#contenedor-cursos {
+    margin-top: 10%;
+    margin-bottom: 5%;
+    width: 90%; /* Aumentamos el ancho máximo */
+    max-width: 1200px; /* Ancho máximo */
+}
+
+h1, h2, h3 {
+    margin-top: 0;
+}
+
+/* Estilos para categorías y cursos */
+.categoria {
+    width: 100%;
+}
+
+.categoria h2 {
+    background-image: linear-gradient(to right, #765ba6, #9963ba);
+    color: #fff;
+    padding: 20px;
+    margin: 0;
+    border-radius: 20px 20px 0 0;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    transition: background-image 0.3s;
+}
+
+.categoria h2:hover {
+    background-image: linear-gradient(to right, #4a148c, #311b92);
+}
+
+.cursos {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Estilos para cursos */
+.cursos {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.curso {
+    position: relative;
+    width: calc(350px); 
+    height: 200px;
+    margin: 0 20px 40px;
+    padding: 20px;
+    border: 2px solid #765ba6;
+    border-radius: 20px;
+    background-color: #fff;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.curso:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+.curso h3 {
+    color: #4a148c;
+    margin-top: 0;
+    margin-bottom: 10px; /* Aumentamos el margen inferior */
+}
+
+.curso p {
+    margin: 10px 0;
+    line-height: 1.6;
+}
+
+.curso img {
+    width: 80px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    margin: 10px;
+}
+
+.curso img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Media Query para pantallas más pequeñas que 600px de ancho */
+@media only screen and (max-width: 600px) {
+    /* Estilos generales */
+    body {
+        font-family: 'Roboto', sans-serif;
+        background-image: linear-gradient(to bottom right, #d9e8fd, #b0d0f9);
+        color: #333;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+    }
+
+    a {
+        color: #4a148c;
+        text-decoration: none;
+        transition: color 0.3s;
+    }
+
+    a:hover {
+        color: #311b92;
+    }
+
+    /* Estilos para el contenedor de cursos */
+    #contenedor-cursos {
+        margin-top: 5%;
+        margin-bottom: 2.5%;
+        width: 45%; /* Aumentamos el ancho máximo */
+        max-width: 600px; /* Ancho máximo */
+    }
+
+    h1, h2, h3 {
+        margin-top: 0;
+    }
+
+    /* Estilos para categorías y cursos */
+    .categoria {
+        width: 100%;
+    }
+
+    .categoria h2 {
+        background-image: linear-gradient(to right, #765ba6, #9963ba);
+        color: #fff;
+        padding: 10px;
+        margin: 0;
+        border-radius: 10px 10px 0 0;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        transition: background-image 0.3s;
+    }
+
+    .categoria h2:hover {
+        background-image: linear-gradient(to right, #4a148c, #311b92);
+    }
+
+    .cursos {
+        margin-top: 10px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    /* Estilos para cursos */
+    .cursos {
+        margin-top: 10px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .curso {
+        position: relative;
+        width: calc(175px); 
+        height: 100px;
+        margin: 0 10px 20px;
+        padding: 10px;
+        border: 1px solid #765ba6;
+        border-radius: 10px;
+        background-color: #fff;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .curso:hover {
+        transform: translateY(-2.5px);
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .curso h3 {
+        color: #4a148c;
+        margin-top: 0;
+        margin-bottom: 5px; /* Aumentamos el margen inferior */
+    }
+
+    .curso p {
+        margin: 5px 0;
+        line-height: 0.8;
+    }
+
+    .curso img {
+        width: 40px;
+        height: auto;
+        border-radius: 5px;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        margin: 5px;
+    }
+
+    .curso img:hover {
+        transform: scale(1.05);
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    }
+}
+

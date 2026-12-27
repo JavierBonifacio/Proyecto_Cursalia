@@ -1,0 +1,516 @@
+/* Estilos Generales */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.location {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 0;
+}
+
+.location-info {
+    flex: 1;
+    margin-right: 20px;
+    margin-left: 80px; /* Agrega margen izquierdo para igualar al de la sección anterior */
+}
+
+.location-info h2 {
+    color: #4527a0; /* Morado */
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.location-info p {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.location-map {
+    flex: 1;
+    padding-left: 20px;
+    padding-right: 80px; /* Ajusta este valor según tus necesidades */
+    text-align: center;
+    margin-right: 80px; /* Ajusta este valor para igualar el margen derecho de la imagen superior */
+}
+
+/* Estilos para el mapa de Google */
+.location-map iframe {
+    width: 100%;
+    height: 450px; /* Altura deseada para el mapa */
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+
+.testimonials {
+    background-color: #eaeaea;
+    padding-top: 20px;
+    padding-bottom: 60px;
+}
+
+/* Estilos del Carrusel de Testimonios */
+.testimonial-carousel {
+    margin-left: 80px;
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: hidden;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    margin-top: 80px; /* Ajusta este valor según la altura de tu navbar */
+}
+
+.container h2{
+    color: #4527a0; /* Morado */
+    font-size: 36px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.testimonial {
+    flex: 0 0 auto;
+    width: calc(100% / 3.55); /* Ancho de cada testimonio */
+    margin-right: 30px;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    scroll-snap-align: start;
+}
+
+.testimonial:nth-child(3) {
+    margin-right: 125px;
+}
+
+.testimonial img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.quote {
+    position: relative;
+}
+
+.quote:before {
+    content: "";
+    position: absolute;
+    top: -10px;
+    left: 30px;
+    width: 0;
+    height: 0;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    border-right: 10px solid #fff;
+}
+
+.quote p {
+    margin: 0;
+    padding: 10px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+cite {
+    font-style: italic;
+    color: #888;
+    display: block;
+    margin-top: 10px;
+    text-align: right;
+}
+
+.about-us {
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 0;
+}
+
+.about-us-content {
+    flex: 1;
+    margin-left: 80px;
+    max-width: 800px;
+    justify-content: justify;
+}
+
+.about-us-content h2 {
+    color: #4527a0; /* Morado */
+    font-size: 36px;
+    margin-bottom: 20px;    
+}
+
+.about-us-content p {
+    font-size: 20px;    
+    line-height: 1.6;
+}
+
+.about-us-image {
+    flex: 1;
+    padding-left: 20px;
+    text-align: center;
+}
+
+.about-us img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* CSS */
+.image-container {
+    width: 100%; /* Asegura que el contenedor de la imagen tenga el ancho de la página completa */
+    display: flex;
+    justify-content: flex-end; /* Alinea la imagen a la derecha */
+}
+
+.image-container img {
+    max-width: 50%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Estilos de la Sección "Preguntas Frecuentes" */
+.faq {
+    padding-top: 20px;
+    padding-bottom: 80px;
+    background-color: #e0e0e0;
+}
+
+.faq h2 {
+    color: #4527a0; /* Morado */
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.question {
+    margin-bottom: 40px;
+}
+
+.question h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.question p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Estilos de la Sección "Contacto" */
+.contact {
+    padding: 80px;
+    margin-bottom: 50px;
+    background-color: #d6d6d6;
+}
+
+.contact h2 {
+    color: #4527a0; /* Morado */
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.contact form input[type="text"],
+.contact form input[type="email"],
+.contact form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.contact form textarea {
+    height: 200px;
+}
+
+.contact form button[type="submit"] {
+    background-color: #4527a0; /* Morado */
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.contact form button[type="submit"]:hover {
+    background-color: #5f3dc4; /* Morado más oscuro */
+}
+
+/* Media Query para pantallas más pequeñas que 600px de ancho */
+@media only screen and (max-width: 600px) {
+    /* Estilos generales */
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f9f9f9;
+        color: #333;
+        line-height: 0.8;
+    }
+
+    .container {
+        max-width: 600px;
+        padding: 0 10px;
+    }
+
+    .location {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 25px 0;
+    }
+
+    .location-info {
+        flex: 1;
+        margin-right: 10px;
+        margin-left: 40px; /* Agrega margen izquierdo para igualar al de la sección anterior */
+    }
+
+    .location-info h2 {
+        color: #4527a0; /* Morado */
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    .location-info p {
+        font-size: 10px;
+        line-height: 0.8;
+    }
+
+    .location-map {
+        flex: 1;
+        padding-left: 10px;
+        padding-right: 40px; /* Ajusta este valor según tus necesidades */
+        text-align: center;
+        margin-right: 40px; /* Ajusta este valor para igualar el margen derecho de la imagen superior */
+    }
+
+    /* Estilos para el mapa de Google */
+    .location-map iframe {
+        width: 100%;
+        height: 225px; /* Altura deseada para el mapa */
+        border: none;
+        border-radius: 4px;
+        box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.05);
+    }
+
+    .testimonials {
+        background-color: #eaeaea;
+        padding-top: 10px;
+        padding-bottom: 30px;
+    }
+
+    /* Estilos del Carrusel de Testimonios */
+    .testimonial-carousel {
+        margin-left: 40px;
+        display: flex;
+        flex-wrap: nowrap;
+        overflow-x: hidden;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        margin-top: 40px; /* Ajusta este valor según la altura de tu navbar */
+    }
+
+    .container h2{
+        color: #4527a0; /* Morado */
+        font-size: 18px;
+        margin-bottom: 10px;
+        text-align: center;
+    }
+
+    .testimonial {
+        flex: 0 0 auto;
+        width: calc(100% / 1.775); /* Ancho de cada testimonio */
+        margin-right: 15px;
+        padding: 10px;
+        background-color: #fff;
+        border: 0.5px solid #ddd;
+        border-radius: 5px;
+        box-shadow: 0 0 5px rgba(0, 0, 0, 0.05);
+        scroll-snap-align: start;
+    }
+
+    .testimonial:nth-child(3) {
+        margin-right: 62.5px;
+    }
+
+    .testimonial img {
+        width: 40px;
+        height: 40px;
+        border-radius: 25%;
+        margin-bottom: 7.5px;
+    }
+
+    .quote {
+        position: relative;
+    }
+
+    .quote:before {
+        content: "";
+        position: absolute;
+        top: -5px;
+        left: 15px;
+        width: 0;
+        height: 0;
+        border-top: 5px solid transparent;
+        border-bottom: 5px solid transparent;
+        border-right: 5px solid #fff;
+    }
+
+    .quote p {
+        margin: 0;
+        padding: 5px;
+        background-color: #fff;
+        border: 0.5px solid #ddd;
+        border-radius: 2.5px;
+        box-shadow: 0 1px 2.5px rgba(0, 0, 0, 0.05);
+    }
+
+    cite {
+        font-style: italic;
+        color: #888;
+        display: block;
+        margin-top: 5px;
+        text-align: right;
+    }
+
+    .about-us {
+        background-color: #f4f4f4;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 25px 0;
+    }
+
+    .about-us-content {
+        flex: 1;
+        margin-left: 40px;
+        max-width: 400px;
+        justify-content: justify;
+    }
+
+    .about-us-content h2 {
+        color: #4527a0; /* Morado */
+        font-size: 18px;
+        margin-bottom: 10px;    
+    }
+
+    .about-us-content p {
+        font-size: 10px;    
+        line-height: 0.8;
+    }
+
+    .about-us-image {
+        flex: 1;
+        padding-left: 10px;
+        text-align: center;
+    }
+
+    .about-us img {
+        max-width: 50%;
+        height: auto;
+        border-radius: 4px;
+    }
+
+    /* CSS */
+    .image-container {
+        width: 100%; /* Asegura que el contenedor de la imagen tenga el ancho de la página completa */
+        display: flex;
+        justify-content: flex-end; /* Alinea la imagen a la derecha */
+    }
+
+    .image-container img {
+        max-width: 25%;
+        height: auto;
+        border-radius: 4px;
+        box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.05);
+    }
+
+
+    /* Estilos de la Sección "Preguntas Frecuentes" */
+    .faq {
+        padding-top: 10px;
+        padding-bottom: 40px;
+        background-color: #e0e0e0;
+    }
+
+    .faq h2 {
+        color: #4527a0; /* Morado */
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    .question {
+        margin-bottom: 20px;
+    }
+
+    .question h3 {
+        font-size: 12px;
+        margin-bottom: 5px;
+    }
+
+    .question p {
+        font-size: 8px;
+        line-height: 0.8;
+    }
+
+    /* Estilos de la Sección "Contacto" */
+    .contact {
+        padding: 40px;
+        margin-bottom: 25px;
+        background-color: #d6d6d6;
+    }
+
+    .contact h2 {
+        color: #4527a0; /* Morado */
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    .contact form input[type="text"],
+    .contact form input[type="email"],
+    .contact form textarea {
+        width: 100%;
+        padding: 5px;
+        margin-bottom: 10px;
+        border-radius: 2.5px;
+        border: 0.5px solid #ccc;
+    }
+
+    .contact form textarea {
+        height: 100px;
+    }
+
+    .contact form button[type="submit"] {
+        background-color: #4527a0; /* Morado */
+        color: #fff;
+        border: none;
+        padding: 5px 10px;
+        border-radius: 2.5px;
+        cursor: pointer;
+        font-size: 8px;
+    }
+
+    .contact form button[type="submit"]:hover {
+        background-color: #5f3dc4; /* Morado más oscuro */
+    }
+}

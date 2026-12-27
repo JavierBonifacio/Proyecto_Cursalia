@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursalia</title>
+    <link rel="stylesheet" href="estilos/estilos.css">
+    <link rel="stylesheet" href="estilos/estilosNosotros.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <form action="index.html">
+                <button type="submit" class="logo">
+                    <img src="img/logo.png" alt="Cursalia" />
+                </button>
+            </form>
+
+            <nav id="menu-principal">
+                <ul>
+                    <li><a href="nosotros.html">Sobre Nosotros</a></li>
+                    <li><a href="cursos.html">Cursos</a></li>
+                    <li><a href="precios.html">Precios</a></li>
+                    <li><a href="contacto.html">Contactanos</a></li>
+                    <li><a href="foro.html">Foro</a></li>
+                </ul>
+            </nav>
+            <div class="search-container">
+                <input type="text" placeholder="Buscar..." />
+                <button type="submit"><i class="fa fa-search"></i>Buscar</button>
+            </div>
+
+            <div class="login-container">
+                <form>
+                    <button type="button" class="login-button" onclick="login()">
+                        Iniciar sesión
+                    </button>
+                </form>
+            </div>
+            <div class="registro-container">
+                <form>
+                    <button type="button" class="registro-button" onclick="registro()">
+                        Registrar
+                    </button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="about-us">
+            <div class="about-us-content">
+                <h2>¿Quién Soy?</h2>
+                <p>Soy un entusiasta del aprendizaje y la tecnología, con sede en la hermosa ciudad de Cáceres, España. Nuestra plataforma surgió de la visión de proporcionar una educación de calidad y accesible para todos, sin importar su ubicación o situación.</p>
+            </div>
+            <div class="about-us-image">
+                <img src="img/equipo.jpeg" alt="Equipo de Cursalia">
+            </div>
+        </section>
+
+        <section class="location">
+            <div class="location-info">
+                <h2>Nuestra Ubicación</h2>
+                <p>Estamos ubicados en la hermosa ciudad de Cáceres, España. Aquí tienes nuestra dirección:</p>
+                <p>C. Lima, s/n, Centro-Casco Antiguo, 10005 Cáceres<br> Cáceres, España</p>
+            </div>
+            <div class="location-map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3081.018162242827!2d-6.387585848695588!3d39.4663743391438!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd15a3b1413b6791%3A0xcbb646759bb279e5!2sIES%20Agora!5e0!3m2!1sen!2ses!4v1621429039781!5m2!1sen!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>        
+        </section>
+
+        <section id="testimonios" class="testimonials">
+            <div class="container">
+                <h2>Testimonios de Usuarios</h2>
+                <div class="testimonial-carousel">
+                    <div class="testimonial">
+                        <img src="img/usuarioTestimonio.jpeg" alt="Usuario 1">
+                        <div class="quote">
+                            <p>¡Cursalia ha sido una excelente plataforma para expandir mis conocimientos! Los cursos son fáciles de entender y muy útiles.</p>
+                        </div>
+                        <cite>- María García</cite>
+                    </div>
+                    <div class="testimonial">
+                        <img src="img/usuarioTestimonio.jpeg" alt="Usuario 2">
+                        <div class="quote">
+                            <p>Gracias a Cursalia, he podido adquirir nuevas habilidades que me han ayudado a avanzar en mi carrera profesional. ¡Altamente recomendado!</p>
+                        </div>
+                        <cite>- Juan Pérez</cite>
+                    </div>
+                    <div class="testimonial">
+                        <img src="img/usuarioTestimonio.jpeg" alt="Usuario 3">
+                        <div class="quote">
+                            <p>Los cursos de Cursalia me han ayudado a mejorar mis habilidades y ampliar mis horizontes. ¡Excelente contenido y profesores!</p>
+                        </div>
+                        <cite>- Laura Martínez</cite>
+                    </div>
+                    <div class="testimonial">
+                        <img src="img/usuarioTestimonio.jpeg" alt="Usuario 4">
+                        <div class="quote">
+                            <p>Estoy muy impresionado con la calidad de los cursos en Cursalia. La plataforma es fácil de usar y el contenido es excelente.</p>
+                        </div>
+                        <cite>- Roberto Fernández</cite>
+                    </div>
+                    <div class="testimonial">
+                        <img src="img/usuarioTestimonio.jpeg" alt="Usuario 5">
+                        <div class="quote">
+                            <p>Cursalia me ha ayudado a adquirir nuevas habilidades que son relevantes para mi trabajo. ¡Definitivamente vale la pena cada centavo!</p>
+                        </div>
+                        <cite>- Ana López</cite>
+                    </div>
+                    <div class="testimonial">
+                        <img src="img/usuarioTestimonio.jpeg" alt="Usuario 6">
+                        <div class="quote">
+                            <p>Recomendaría Cursalia a cualquiera que busque aprender algo nuevo. Los cursos son de alta calidad y la plataforma es fácil de navegar.</p>
+                        </div>
+                        <cite>- Javier García</cite>
+                    </div>
+                </div>                
+            </div>
+        </section>
+        
+
+        <section id="faq" class="faq">
+            <div class="container">
+                <h2>Preguntas Frecuentes</h2>
+                <div class="question">
+                    <h3>¿Cómo puedo inscribirme en un curso?</h3>
+                    <p>Para inscribirte en uno de nuestros cursos, simplemente visita la página del curso y haz clic en el botón "Inscribirse".</p>
+                </div>
+                <div class="question">
+                    <h3>¿Cómo puedo acceder a mi curso después de inscribirme?</h3>
+                    <p>Una vez que te hayas inscrito en un curso, podrás acceder a él iniciando sesión en tu cuenta de Cursalia y yendo a la sección "Mis Cursos".</p>
+                </div>
+                <div class="question">
+                    <h3>¿Qué sucede si tengo problemas técnicos durante un curso?</h3>
+                    <p>Si experimentas algún problema técnico durante un curso, por favor contáctanos y estaremos encantados de ayudarte a resolverlo lo antes posible.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact">
+            <div class="container">
+                <h2>Sugerencias</h2>
+                <form id="formularioContacto" action="#">
+                    <input id="nombre" type="text" placeholder="Titulo">
+                    <input id="correoElectronico" type="email" placeholder="Correo Electrónico">
+                    <textarea id="mensaje" placeholder="Mensaje"></textarea>
+                    <button type="submit">Enviar Mensaje</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Cursalia - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="scripts/nosotros.js"></script>
+    <script src="scripts/login.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="scripts/index.js"></script>
+    <script>
+        function login() {
+            window.location.href = "login.html";
+        }
+
+        function registro() {
+            window.location.href = "registro.html";
+        }
+    </script>
+</body>
+</html>

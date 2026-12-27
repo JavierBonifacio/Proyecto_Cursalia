@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursalia</title>
+    <link rel="stylesheet" href="estilos/estilos.css">
+    <link rel="stylesheet" href="estilos/estilosIndex.css">
+    <link rel="stylesheet" href="estilos/estilosNosotros.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <form action="index.html">
+                <button type="submit" class="logo">
+                    <img src="img/logo.png" alt="Cursalia">
+                </button>
+            </form>
+
+            <nav id="menu-principal">
+                <ul>
+                    <li><a href="nosotros.html">Sobre Nosotros</a></li>
+                    <li><a href="cursos.html">Cursos</a></li>
+                    <li><a href="precios.html">Precios</a></li>
+                    <li><a href="contacto.html">Contactanos</a></li>
+                    <li><a href="foro.html">Foro</a></li>
+                </ul>
+            </nav>
+            <div class="search-container">
+                <input type="text" placeholder="Buscar...">
+                <button type="submit"><i class="fa fa-search"></i>Buscar</button>
+            </div>
+
+            <div class="login-container">
+                <form>
+                    <button type="button" class="login-button" onclick="login()">
+                        Iniciar sesión
+                    </button>
+                </form>
+            </div>
+            <div class="registro-container">
+                <form>
+                    <button type="button" class="registro-button" onclick="registro()">
+                        Registrar
+                    </button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="about-us">
+            <div class="about-us-content">
+                <h2>Cursalia</h2>
+                <p>
+                    Cursalia es una plataforma educativa comprometida con ofrecer una
+                    experiencia de aprendizaje de calidad para todos. Nuestro objetivo
+                    es proporcionar acceso a una amplia gama de cursos en línea para que
+                    puedas adquirir nuevas habilidades y avanzar en tu carrera
+                    profesional.
+                </p>
+                <a href="nosotros.html">Más sobre nosotros</a>
+            </div>
+            <div class="about-us-image">
+                <img src="img/presentacionIndex.png" alt="Equipo de Cursalia" />
+            </div>
+        </section>
+
+        <section class="forum">
+            <div class="forum-image">
+                <img src="img/foro.png" alt="Foro de Cursalia" />
+            </div>
+            <div class="forum-content">
+                <h2>Explora Nuestro Foro</h2>
+                <p>
+                    Nuestro foro es un espacio interactivo donde puedes conectarte con
+                    otros estudiantes, hacer preguntas, compartir ideas y obtener
+                    respuestas a tus dudas.
+                </p>
+                <a href="foro.html">Visitar el Foro</a>
+            </div>            
+        </section>
+
+        <section id="testimonios" class="testimonials">
+            <div class="container">
+                <h2>Testimonios de Usuarios</h2>
+                <div class="testimonial-carousel">
+                    <div class="testimonial">
+                        <img src="img/usuarioTestimonio.jpeg" alt="Usuario 1" />
+                        <div class="quote">
+                            <p>
+                                ¡Cursalia ha sido una excelente plataforma para expandir mis
+                                conocimientos! Los cursos son fáciles de entender y muy
+                                útiles.
+                            </p>
+                        </div>
+                        <cite>- María García</cite>
+                    </div>
+                    <div class="testimonial">
+                        <img src="img/usuarioTestimonio.jpeg" alt="Usuario 2" />
+                        <div class="quote">
+                            <p>
+                                Gracias a Cursalia, he podido adquirir nuevas habilidades que
+                                me han ayudado a avanzar en mi carrera profesional. ¡Altamente
+                                recomendado!
+                            </p>
+                        </div>
+                        <cite>- Juan Pérez</cite>
+                    </div>
+                    <div class="testimonial">
+                        <img src="img/usuarioTestimonio.jpeg" alt="Usuario 3" />
+                        <div class="quote">
+                            <p>
+                                Los cursos de Cursalia me han ayudado a mejorar mis
+                                habilidades y ampliar mis horizontes. ¡Excelente contenido y
+                                profesores!
+                            </p>
+                        </div>
+                        <cite>- Laura Martínez</cite>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="courses">
+            <h2>Nuestros Cursos Destacados</h2>
+            <div class="course-container">
+                <a href="leccionCurso.html?id=4">
+                    <div class="course">
+                        <img src="img/introProgramar.png" alt="Curso 1" />
+                        <h3>JavaScript para Principiantes</h3>
+                        <p>
+                            Aprende los conceptos básicos de la programación web y comienza a
+                            desarrollar tus propias aplicaciones.
+                        </p>
+                    </div>
+                </a>
+                <a href="leccionCurso.html?id=2">
+                    <div class="course">
+                        <img src="img/disenografico.png" alt="Curso 2" />
+                        <h3>Photoshop</h3>
+                        <p>
+                            Domina las herramientas y técnicas avanzadas de diseño gráfico para
+                            crear proyectos impresionantes.
+                        </p>
+                    </div>
+                </a>
+                <a href="leccionCurso.html?id=3">
+                    <div class="course">
+                        <img src="img/ingles.png" alt="Curso 3" />
+                        <h3>Inglés</h3>
+                        <p>
+                            Descubre las estrategias más efectivas para promocionar tu negocio
+                            en línea y alcanzar a tu audiencia objetivo.
+                        </p>
+                    </div>
+                </a>
+                
+            </div>
+        </section>
+
+        <section class="user-stats">
+            <h2>Estadísticas de Usuarios</h2>
+            <div class="stats-container">
+                <div class="chart-container">
+                    <canvas id="ageChart"></canvas>
+                </div>
+                <div class="stats-info">
+                    <div class="stat-item">
+                        <h3>Total de Usuarios</h3>
+                        <p>15.000</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>Usuarios Activos</h3>
+                        <p>12.345</p>
+                    </div>                    
+                </div>
+                <div class="stats-info">
+                    <div class="stat-item">
+                        <h3>Usuarios del Último Mes</h3>
+                        <p>1.234</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>Usuarios Premium</h3>
+                        <p>5.678</p>
+                    </div>
+                </div>
+            </div>
+        </section>                           
+        
+        <section class="subscription-options">
+            <h2>Compra tu Plan de Pago</h2>
+            <div class="subscription-option-container">
+                <div class="subscription-option" data-price="29.99">
+                    <h3>Suscripción Básica <strong>29.99€</strong></h3>
+                    <p>Máximo de 5 cursos al mes</p>
+                    <p>Recursos de aprendizaje limitados</p>
+                    <p>Sin soporte</p>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <footer>
+        <p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/">
+            <span property="dct:title">Cursalia</span> por
+            <span property="cc:attributionName">Javier Bonifacio Hernández</span>
+            esta marcada con
+            <a href="https://creativecommons.org/publicdomain/zero/1.0/?ref=chooser-v1" target="_blank"
+                rel="license noopener noreferrer" style="display: inline-block">CC0 1.0 Universal<img style="
+              height: 22px !important;
+              margin-left: 3px;
+              vertical-align: text-bottom;
+            " src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1" alt=""><img style="
+              height: 22px !important;
+              margin-left: 3px;
+              vertical-align: text-bottom;
+            " src="https://mirrors.creativecommons.org/presskit/icons/zero.svg?ref=chooser-v1" alt=""></a>
+        </p>
+    </footer>
+
+    <script src="scripts/login.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="scripts/index.js"></script>
+    <script src="scripts/precios.js"></script>
+    <script>
+        function login() {
+            window.location.href = "login.html";
+        }
+
+        function registro() {
+            window.location.href = "registro.html";
+        }
+    </script>
+</body>
+</html>

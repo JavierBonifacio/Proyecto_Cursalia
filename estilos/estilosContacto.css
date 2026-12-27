@@ -1,0 +1,172 @@
+main {
+    background-color: #fff;
+    padding: 40px;
+}
+
+.contact {
+    max-width: 800px;
+    margin: 80px auto 40px; /* Margen superior añadido y margen inferior aumentado */
+}
+
+.contact h2 {
+    color: #4527a0;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+#formularioContacto {
+    margin-top: 40px;
+}
+
+#formularioContacto label {
+    display: block;
+    margin-bottom: 5px;
+    color: #4527a0;
+    font-weight: bold; /* Labels en negrita */
+}
+
+#formularioContacto input[type="text"],
+#formularioContacto input[type="email"],
+#formularioContacto input[type="tel"],
+#formularioContacto textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 30px; /* Margen inferior aumentado */
+    border: none;
+    border-radius: 8px;
+    background-color: #f5f5f5;
+    color: #333;
+    font-size: 16px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+#formularioContacto input[type="text"]:focus,
+#formularioContacto input[type="email"]:focus,
+#formularioContacto input[type="tel"]:focus,
+#formularioContacto textarea:focus {
+    outline: none;
+    background-color: #e0e0e0;
+}
+
+#formularioContacto textarea {
+    height: 130px;
+}
+
+#formularioContacto button[type="submit"] {
+    background-color: #4527a0;
+    color: #fff;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.3s;
+}
+
+#formularioContacto button[type="submit"]:hover {
+    background-color: #5f3dc4;
+}
+
+.contact-info {
+    position: fixed;
+    top: 150px; /* Ajusta según la altura de tu navbar */
+    right: 20px;
+    background-color: #c8c8c8; /* Cambia el color de fondo si es necesario */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000; /* Asegura que esté por encima del contenido */
+}
+
+.contact-info h3 {
+    color: #4527a0;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.social-links {
+    list-style: none;
+    padding: 0;
+}
+
+.social-links li {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+.social-links img {
+    width: 30px;
+    height: 30px;
+}
+/* Media Query para pantallas más pequeñas que 600px de ancho */
+@media only screen and (max-width: 600px) {
+    main {
+        padding: 20px;
+    }
+
+    .contact {
+        max-width: 400px;
+        margin: 40px auto 20px;
+    }
+
+    .contact h2 {
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    .contact p {
+        font-size: 9px;
+        line-height: 0.8;
+    }
+
+    #formularioContacto {
+        margin-top: 20px;
+    }
+
+    #formularioContacto label {
+        margin-bottom: 2.5px;
+    }
+
+    #formularioContacto input[type="text"],
+    #formularioContacto input[type="email"],
+    #formularioContacto input[type="tel"],
+    #formularioContacto textarea {
+        padding: 7.5px;
+        margin-bottom: 15px;
+        font-size: 8px;
+    }
+
+    #formularioContacto textarea {
+        height: 65px;
+    }
+
+    #formularioContacto button[type="submit"] {
+        padding: 7.5px 15px;
+        font-size: 9px;
+    }
+
+    .contact-info {
+        top: 75px;
+        right: 10px;
+        padding: 10px;
+    }
+
+    .contact-info h3 {
+        font-size: 12px;
+        margin-bottom: 10px;
+    }
+
+    .social-links li {
+        margin-right: 7.5px;
+    }
+
+    .social-links img {
+        width: 15px;
+        height: 15px;
+    }
+}

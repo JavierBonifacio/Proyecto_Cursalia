@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cursalia</title>
+    <link rel="stylesheet" href="estilos/estilos.css" />
+    <link rel="stylesheet" href="estilos/estilosPerfil.css" />
+  </head>
+
+  <body>
+    <header>
+      <div class="nav-container">
+        <form action="/">
+          <button type="submit" class="logo">
+            <img src="img/logo.png" alt="Cursalia" />
+          </button>
+        </form>
+
+        <nav id="menu-principal">
+          <ul>
+            <li><a href="nosotros.html">Sobre Nosotros</a></li>
+            <li><a href="cursos.html">Cursos</a></li>
+            <li><a href="precios.html">Precios</a></li>
+            <li><a href="contacto.html">Contactanos</a></li>
+            <li><a href="foro.html">Foro</a></li>
+          </ul>
+        </nav>
+        <div class="search-container">
+          <input type="text" placeholder="Buscar..." />
+          <button type="submit"><i class="fa fa-search"></i>Buscar</button>
+        </div>
+
+        <div class="login-container"></div>
+        <div class="registro-container"></div>
+      </div>
+    </header>
+    <main>
+      <div class="profile-container">
+        <div class="profile-section personal-info">
+          <h2>Información Personal</h2>
+          <div class="profile-image-container">
+            <div class="profile-image">
+              <img
+                id="imgPerfil"
+                src="fotos_perfil/logoUser.png"
+                alt="Imagen de perfil"
+              />
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="icon"><i class="fa fa-user"></i></div>
+            <span class="label">Nombre:</span>
+            <span id="nombre">Juan</span>
+          </div>
+          <div class="info-item">
+            <div class="icon"><i class="fa fa-user"></i></div>
+            <span class="label">Apellido:</span>
+            <span id="apellido">Pérez</span>
+          </div>
+          <div class="info-item">
+            <div class="icon"><i class="fa fa-envelope"></i></div>
+            <span class="label">Email:</span>
+            <span id="email">correo@example.com</span>
+          </div>
+          <div class="info-item">
+            <div class="icon"><i class="fa fa-calendar"></i></div>
+            <span class="label">Fecha de Nacimiento:</span>
+            <span id="fecha_nacimiento">01/01/1990</span>
+          </div>
+          <div class="info-item">
+            <div class="icon"><i class="fa fa-venus-mars"></i></div>
+            <span class="label">Género:</span>
+            <span id="genero">Masculino</span>
+          </div>
+          <div class="info-item">
+            <div class="icon"><i class="fa fa-phone"></i></div>
+            <span class="label">Teléfono:</span>
+            <span id="telefono">123456789</span>
+          </div>
+        </div>
+
+        <div class="profile-section personal-info">
+          <h2>Dirección</h2>
+          <div class="info-item">
+            <div class="icon"><i class="fa fa-map-marker"></i></div>
+            <span class="label">Dirección:</span>
+            <span id="direccion">Calle Principal, 123</span>
+          </div>
+          <div class="info-item">
+            <div class="icon"><i class="fa fa-city"></i></div>
+            <span class="label">Ciudad:</span>
+            <span id="ciudad">Ciudad</span>
+          </div>
+          <div class="info-item">
+            <div class="icon"><i class="fa fa-address-card"></i></div>
+            <span class="label">Código Postal:</span>
+            <span id="codigo_postal">12345</span>
+          </div>
+          <div class="info-item">
+            <div class="icon"><i class="fa fa-flag"></i></div>
+            <span class="label">País:</span>
+            <span id="pais">País</span>
+          </div>
+        </div>
+
+        <div class="profile-section others">
+          <h2>Otros</h2>
+          <div class="info-item">
+            <div class="icon"><i class="fa fa-info-circle"></i></div>
+            <span class="label">Biografía:</span>
+            <span id="biografia">Texto de biografía</span>
+          </div>
+          <div class="info-item">
+            <div class="icon"><i class="fa fa-star"></i></div>
+            <span class="label">Suscripción:</span>
+            <span id="nivel_suscripcion">Premium</span>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button class="edit-profile">
+            Editar Perfil <img src="img/editar.png" />
+          </button>
+          <button class="delete-account" onclick="eliminarUsuario()">
+            Borrar Cuenta <img src="img/borrar.png" />
+          </button>
+          <button class="cancelar_suscripcion" onclick="cancelarSuscripcion()">
+            Cancelar Suscripcion <img src="img/cancelar.png" />
+          </button>
+        </div>
+      </div>
+
+      <div id="edit-form" style="display: none">
+        <div id="general">
+          <form>
+            <div class="column1">
+              <input
+                type="hidden"
+                id="usuario_id"
+                name="usuario_id"
+                value="<?php echo $_SESSION['usuario_id']; ?>"
+              />
+
+              <label for="edit-nombre">Nombre:</label><br />
+              <input type="text" id="edit-nombre" name="nombre" /><br />
+
+              <label for="edit-apellido">Apellido:</label><br />
+              <input type="text" id="edit-apellido" name="apellido" /><br />
+
+              <label for="edit-email">Email:</label><br />
+              <input type="email" id="edit-email" name="email" /><br />
+
+              <label for="edit-fecha_nacimiento">Fecha de Nacimiento:</label
+              ><br />
+              <input type="date" id="edit-fecha_nacimiento" name="fecha_nacimiento" /><br />
+
+              <label for="edit-genero">Género:</label><br />
+              <input type="text" id="edit-genero" name="genero" /><br />
+            </div>
+            <div class="column2">
+              <label for="edit-telefono">Teléfono:</label><br />
+              <input type="tel" id="edit-telefono" name="telefono" /><br />
+
+              <label for="edit-direccion">Dirección:</label><br />
+              <input type="text" id="edit-direccion" name="direccion" /><br />
+
+              <label for="edit-ciudad">Ciudad:</label><br />
+              <input type="text" id="edit-ciudad" name="ciudad" /><br />
+
+              <label for="edit-codigo_postal">Código Postal:</label><br />
+              <input type="text" id="edit-codigo_postal" name="codigo_postal" /><br />
+
+              <label for="edit-pais">País:</label><br />
+              <input type="text" id="edit-pais" name="pais" /><br />
+
+              <label for="edit-biografia">Biografía:</label><br />
+              <textarea id="edit-biografia" name="biografia"></textarea><br />
+
+              <label for="edit-foto">Foto de perfil:</label><br />
+              <input type="file" id="edit-foto" name="foto" /><br />
+            </div>
+          </form>
+          <input
+            id="actualizarUser"
+            onclick="guardarCambios()"
+            type="submit"
+            value="Guardar cambios"
+          />
+        </div>
+      </div>
+    </main>
+    <footer>
+      <p
+        xmlns:cc="http://creativecommons.org/ns#"
+        xmlns:dct="http://purl.org/dc/terms/"
+      >
+        <span property="dct:title">Cursalia</span> por
+        <span property="cc:attributionName">Javier Bonifacio Hernández</span>
+        esta marcada con
+        <a
+          href="https://creativecommons.org/publicdomain/zero/1.0/?ref=chooser-v1"
+          target="_blank"
+          rel="license noopener noreferrer"
+          style="display: inline-block"
+          >CC0 1.0 Universal<img
+            style="
+              height: 22px !important;
+              margin-left: 3px;
+              vertical-align: text-bottom;
+            "
+            src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"
+            alt="" /><img
+            style="
+              height: 22px !important;
+              margin-left: 3px;
+              vertical-align: text-bottom;
+            "
+            src="https://mirrors.creativecommons.org/presskit/icons/zero.svg?ref=chooser-v1"
+            alt=""
+        /></a>
+      </p>
+    </footer>
+    <script src="scripts/login.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="scripts/index.js"></script>
+    <script src="scripts/perfil.js"></script>
+  </body>
+</html>

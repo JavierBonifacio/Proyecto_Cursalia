@@ -1,0 +1,304 @@
+nav ul{
+    margin-top: 15px;
+}
+
+/* Estilos para el contenido principal */
+main {
+    background-color: #f0f0f0; /* Cambiar el color de fondo a un gris más oscuro */
+    background-image: url('../img/fondoPrecios.jpg'); 
+    background-size: cover; /* Ajustar la imagen para cubrir todo el fondo */
+    padding: 20px; /* Añadir un espacio interior para separar del borde */
+    margin-top: 4%;
+    margin-bottom: 50px; /* Esto debe ser al menos igual o mayor que la altura del footer */
+}
+
+#informacion {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+#informacion h2 {
+    margin-top: 0;
+}
+
+#informacion h3 {
+    margin-top: 20px;
+}
+
+#informacion ul {
+    padding-left: 20px;
+}
+
+#informacion ul li {
+    margin-bottom: 10px;
+}
+
+#blog .container {
+    border: 1px solid #ddd;
+    padding: 50px;
+    margin: 0 auto; /* Centra el contenedor en la página */
+    max-width: 1100px; /* Ajusta esto al ancho que desees */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    background: #ffffff;
+    margin-top: 20px;
+}
+
+
+#blog h2 {
+    border-bottom: 2px solid #e8491d;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.message-header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.message-header .user {
+    order: 1;
+}
+
+.message-header .fecha {
+    margin-left: auto;
+    color: #888;
+    font-size: 0.9em;
+}
+
+.blog-post {
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+}
+
+.blog-post:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.blog-post h3 {
+    margin-top: 0;
+    color: #333;
+    font-size: 1.5em;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+.blog-post h4.user {
+    margin-top: 10px;
+    color: #333;
+    font-size: 1.2em;
+}
+
+.blog-post .fecha {
+    text-align: right;
+    color: #888;
+    font-size: 0.9em;
+    font-style: italic;
+}
+
+.blog-post p {
+    line-height: 1.6;
+    color: #666;
+}
+
+.blog-post::after {
+    content: '';
+    display: block;
+    clear: both;
+}
+
+#form-nuevo-mensaje {
+    margin-top: 20px;
+    max-width: 100%; /* Cambia el ancho máximo al 100% */
+    width: auto; /* Ajusta el ancho automáticamente */
+    margin-left: auto; /* Centra el formulario en la página */
+    margin-right: auto;
+    margin-bottom: 50px;
+    position: relative; /* Habilita el posicionamiento relativo para los elementos hijos */
+}
+
+
+#form-nuevo-mensaje label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+#form-nuevo-mensaje input[type="text"],
+#form-nuevo-mensaje textarea {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+    width: calc(100% - 22px); /* Resta el espacio para el padding y el borde */
+    max-width: calc(100% - 22px); /* Ajusta el ancho máximo */
+    margin-bottom: 10px; /* Añade un espacio entre los campos */
+}
+
+#form-nuevo-mensaje textarea {
+    resize: vertical;
+    height: 150px; /* Ajusta la altura del textarea según lo necesites */
+}
+
+#boton-enviar {
+    position: relative;
+    margin-top: 10px;
+    padding: 12px 24px;
+    background-color: #1b1c6f;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    float: right; /* Alinea el botón a la derecha */
+}
+
+
+#boton-enviar:hover {
+    background-color: #2e449a; /* Cambia el color de fondo al pasar el mouse */
+}
+
+/* Estilos para el formulario de respuestas */
+.form-nueva-respuesta {
+    display: none;
+    padding: 10px;
+    border-radius: 3px;
+}
+
+.form-nueva-respuesta label {
+    margin-bottom: 3px;
+    font-weight: bold;
+    display: block;
+    font-size: 12px;
+}
+
+.form-nueva-respuesta input[type="text"],
+.form-nueva-respuesta textarea {
+    padding: 6px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    box-sizing: border-box;
+    width: 100%;
+    margin-bottom: 6px;
+    font-size: 12px;
+}
+
+.form-nueva-respuesta textarea {
+    resize: vertical;
+    height: 100px;
+}
+
+.form-nueva-respuesta #boton-responder {
+    padding: 8px 16px;
+    background-color: #1b1c6f;
+    color: #fff;
+    border: 1px solid #1b1c6f;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 12px;
+}
+
+.form-nueva-respuesta #boton-responder:hover {
+    background-color: #2e449a;
+    border-color: #2e449a; /* Cambia el color del borde al pasar el mouse */
+}
+
+/* Media Query para pantallas más pequeñas que 600px de ancho */
+@media only screen and (max-width: 600px) {
+    nav ul {
+        margin-top: 10px;
+    }
+
+    main {
+        padding: 10px;
+        margin-top: 2%;
+        margin-bottom: 25px;
+    }
+
+    #informacion {
+        max-width: 400px;
+    }
+
+    #informacion h3 {
+        margin-top: 10px;
+    }
+
+    #informacion ul li {
+        margin-bottom: 5px;
+    }
+
+    #blog .container {
+        padding: 25px;
+        max-width: 550px;
+        margin-top: 10px;
+    }
+
+    #blog h2 {
+        padding-bottom: 5px;
+        margin-bottom: 10px;
+    }
+
+    .blog-post {
+        padding: 10px;
+        margin-bottom: 15px;
+    }
+
+    .blog-post h3 {
+        font-size: 1.2em;
+        padding-bottom: 5px;
+    }
+
+    .blog-post h4.user {
+        margin-top: 5px;
+        font-size: 1em;
+    }
+
+    .blog-post p {
+        line-height: 1.3;
+    }
+
+    #form-nuevo-mensaje {
+        margin-top: 10px;
+        margin-bottom: 25px;
+    }
+
+    #form-nuevo-mensaje input[type="text"],
+    #form-nuevo-mensaje textarea {
+        padding: 5px;
+        width: calc(100% - 12px);
+        max-width: calc(100% - 12px);
+        margin-bottom: 5px;
+    }
+
+    #form-nuevo-mensaje textarea {
+        height: 75px;
+    }
+
+    #boton-enviar {
+        margin-top: 5px;
+        padding: 6px 12px;
+    }
+
+    .form-nueva-respuesta {
+        padding: 5px;
+    }
+
+    .form-nueva-respuesta input[type="text"],
+    .form-nueva-respuesta textarea {
+        padding: 3px;
+        margin-bottom: 3px;
+        font-size: 10px;
+    }
+
+    .form-nueva-respuesta textarea {
+        height: 50px;
+    }
+
+    .form-nueva-respuesta #boton-responder {
+        padding: 4px 8px;
+        font-size: 10px;
+    }
+}

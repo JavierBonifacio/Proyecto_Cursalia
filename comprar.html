@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="estilos/estilosCompra.css" />
+    <title>Comprar</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="price">
+            <h1 id="precio"></h1>
+        </div>
+        <div class="card__container">
+            <div class="card">
+                <div class="row paypal">
+                    <div class="left">
+                        <input id="pp" type="radio" name="payment" />
+                        <div class="radio"></div>
+                        <label for="pp">Paypal</label>
+                    </div>
+                    <div class="right">
+                        <img src="img/paypal.png" alt="paypal" />
+                    </div>
+                </div>
+                <div class="row credit">
+                    <div class="left">
+                        <input id="cd" type="radio" name="payment" />
+                        <div class="radio"></div>
+                        <label for="cd">Tarjeta de Crédito/Débito</label>
+                    </div>
+                    <div class="right">
+                        <img src="img/visa.png" alt="visa" />
+                        <img src="img/mastercard.png" alt="mastercard" />
+                        <img src="img/amex.png" alt="amex" />
+                        <img src="img/maestro.png" alt="maestro" />
+                    </div>
+                </div>
+                <div class="row cardholder">
+                    <div class="info">
+                        <label for="cardholdername">Nombre</label>
+                        <input placeholder="e.g. Richard Bovell" id="cardholdername" type="text" />
+                    </div>
+                </div>
+                <div class="row number">
+                    <div class="info">
+                        <label for="cardnumber">Número de tarjeta</label>
+                        <input id="cardnumber" type="text" pattern="[0-9]{16,19}" maxlength="19"
+                            placeholder="8888-8888-8888-8888" />
+                    </div>
+                </div>
+                <div class="row details">
+                    <div class="left">
+                        <label for="expiry-date">Fecha de Expiración (MM/YYYY)</label>
+                        <input type="text" id="expiry-date" maxlength="7" placeholder="MM/YYYY">
+                    </div>
+                    <div class="right">
+                        <label for="cvv">CVC/CVV</label>
+                        <input type="text" maxlength="4" placeholder="123" />
+                        <span class="tooltip"
+                            data-balloon="El número de 3 o 4 dígitos en la parte trasera de tu tarjeta."
+                            data-balloon-pos="up">i</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="button">
+            <button type="submit" id="confirmar-pago">
+                <i class="ion-locked"></i> Confirmar el Pago
+            </button>
+        </div>
+    </div>
+</body>
+
+<script src="scripts/comprar.js"></script>
+<script>
+    function login() {
+        window.location.href = "login.html";
+    }
+
+    function registro() {
+        window.location.href = "registro.html";
+    }
+</script>
+
+</html>
+

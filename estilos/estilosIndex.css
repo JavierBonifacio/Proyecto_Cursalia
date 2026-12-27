@@ -1,0 +1,577 @@
+/* Estilos mejorados y coloridos para cada sección y uso */
+
+/* Estilos generales */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    color: #6c5ce7;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #4834d4;
+}
+
+/* Estilos para el main */
+main {
+    margin-top: 80px;
+    margin-bottom: 60px;
+}
+
+/* Estilos para la sección de Presentación de Cursalia */
+.about-us {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0px;
+}
+
+.about-us-content {
+    flex: 1;
+}
+
+.about-us h2 {
+    color: #6c5ce7;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.about-us p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.about-us-image img {
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(108, 92, 231, 0.3);
+}
+
+/* Estilos para la sección de Cursos */
+.courses {
+    text-align: center;
+    margin: 80px;
+}
+
+.courses h2 {
+    color: #6c5ce7;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+/* Contenedor de los cursos */
+.course-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.course {
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 30px;
+    width: 300px;
+    box-shadow: 0px 0px 20px rgba(108, 92, 231, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.course:hover {
+    transform: translateY(-5px);
+}
+
+.course img {
+    width: 40%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.course h3 {
+    color: #6c5ce7;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.course p {
+    font-size: 18px;
+    line-height: 1.5;
+    font-family: 'Helvetica', sans-serif;
+    font-weight: 300;
+    margin-bottom: 15px;
+}
+
+.course a {
+    color: #6c5ce7;
+    font-weight: bold;
+}
+
+.course a:hover {
+    color: #4834d4;
+}
+
+/* Estilos para la sección del Foro */
+.forum {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    margin-bottom: 0;
+    /* Eliminar margen inferior */
+    margin-top: 0;
+    /* Eliminar margen superior */
+    padding-top: 60px;
+    padding: 40px;
+    background-color: #382154e0;
+    color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+.forum-content {
+    flex: 1;
+    margin-left: 100px;
+    margin-right: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.forum h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.forum p {
+    font-size: 18px;
+    line-height: 1.5;
+    font-family: 'Helvetica', sans-serif;
+    font-weight: 300;
+}
+
+.forum a {
+    color: #2cd5ff;
+    font-weight: bold;
+}
+
+.forum-image img {
+    width: 800px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+/* Estilos para la sección de Opciones de Suscripción */
+.subscription-options {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #c6b2ff;
+}
+
+.subscription-options h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.subscription-option-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.subscription-option {
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 20px;
+    flex: 1;
+    margin: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0px 0px 20px rgba(108, 92, 231, 0.3);
+    transition: transform 0.3s ease;
+    min-width: 250px;
+}
+
+.subscription-option:hover {
+    transform: translateY(-5px);
+    cursor: pointer;
+}
+
+.subscription-option h3 {
+    color: #6c5ce7;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.subscription-option p {
+    font-size: 18px;
+    line-height: 1.5;
+    font-family: 'Helvetica', sans-serif;
+    font-weight: 300;
+}
+
+/* Estilos para la sección de Estadísticas de Usuarios */
+.user-stats {
+    text-align: center;
+    background-color: #f9f9ff;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 20px rgba(108, 92, 231, 0.3);
+}
+
+.user-stats h2 {
+    color: #6c5ce7;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.stats-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.chart-container {
+    max-width: 400px;
+    margin-bottom: 20px;
+    padding: 20px;
+    flex: 2 0 400px;
+    max-width: 400px;
+}
+
+.stats-info {
+    margin-left: 50px;
+    max-width: 200px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.stat-item {
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 10px;
+    box-shadow: 0px 0px 20px rgba(108, 92, 231, 0.3);
+    border: 1px solid #c9a5f5;
+    /* Elimina el min-width y agrega max-width */
+    max-width: 250px;
+    max-height: 250px;
+    flex: 1 0 calc(50% - 10px);
+}
+
+.stat-item h3 {
+    color: #6c5ce7;
+    font-size: 20px;
+}
+
+.stat-item p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #555;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-weight: 300;
+    margin-bottom: 0;
+}
+
+/* Media Query para pantallas más pequeñas que 600px de ancho */
+@media only screen and (max-width: 600px) {
+
+    /* Estilos generales */
+    body {
+        font-family: 'Arial', sans-serif;
+        background-color: #f5f5f5;
+        color: #333;
+        margin: 0;
+        padding: 0;
+    }
+
+    a {
+        color: #6c5ce7;
+        text-decoration: none;
+        transition: color 0.3s;
+    }
+
+    a:hover {
+        color: #4834d4;
+    }
+
+    /* Estilos para el main */
+    main {
+        margin-top: 40px;
+        margin-bottom: 30px;
+    }
+
+    /* Estilos para la sección de Presentación de Cursalia */
+    .about-us {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 0px;
+    }
+
+    .about-us-content {
+        flex: 1;
+    }
+
+    .about-us h2 {
+        color: #6c5ce7;
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    .about-us p {
+        font-size: 9px;
+        line-height: 0.8;
+        margin-bottom: 10px;
+    }
+
+    .about-us-image img {
+        max-width: 50%;
+        border-radius: 5px;
+        box-shadow: 0 0 10px rgba(108, 92, 231, 0.15);
+    }
+
+    /* Estilos para la sección de Cursos */
+    .courses {
+        text-align: center;
+        margin: 40px;
+    }
+
+    .courses h2 {
+        color: #6c5ce7;
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    /* Contenedor de los cursos */
+    .course-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .course {
+        background-color: #fff;
+        border-radius: 10px;
+        padding: 15px;
+        width: 150px;
+        box-shadow: 0px 0px 10px rgba(108, 92, 231, 0.15);
+        transition: transform 0.15s ease;
+    }
+
+    .course:hover {
+        transform: translateY(-2.5px);
+    }
+
+    .course img {
+        width: 20%;
+        border-radius: 5px;
+        margin-bottom: 7.5px;
+    }
+
+    .course h3 {
+        color: #6c5ce7;
+        font-size: 12px;
+        margin-bottom: 5px;
+    }
+
+    .course p {
+        font-size: 9px;
+        line-height: 0.75;
+        font-family: 'Helvetica', sans-serif;
+        font-weight: 150;
+        margin-bottom: 7.5px;
+    }
+
+    .course a {
+        color: #6c5ce7;
+        font-weight: bold;
+    }
+
+    .course a:hover {
+        color: #4834d4;
+    }
+
+    /* Estilos para la sección del Foro */
+    .forum {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        text-align: left;
+        margin-bottom: 0;
+        /* Eliminar margen inferior */
+        margin-top: 0;
+        /* Eliminar margen superior */
+        padding-top: 30px;
+        padding: 20px;
+        background-color: #382154e0;
+        color: #fff;
+        border-radius: 10px;
+        box-shadow: 0 2.5px 7.5px rgba(0, 0, 0, 0.05);
+    }
+
+
+    .forum-content {
+        flex: 1;
+        margin-left: 50px;
+        margin-right: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .forum h2 {
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    .forum p {
+        font-size: 9px;
+        line-height: 0.75;
+        font-family: 'Helvetica', sans-serif;
+        font-weight: 150;
+    }
+
+    .forum a {
+        color: #2cd5ff;
+        font-weight: bold;
+    }
+
+    .forum-image img {
+        width: 400px;
+        height: auto;
+        border-radius: 5px;
+        box-shadow: 0 0 10px rgba(255, 255, 255, 0.15);
+    }
+
+    /* Estilos para la sección de Opciones de Suscripción */
+    .subscription-options {
+        text-align: center;
+        padding: 10px 0;
+        background-color: #c6b2ff;
+    }
+
+    .subscription-options h2 {
+        font-size: 15px;
+        margin-bottom: 10px;
+        color: #ffffff;
+    }
+
+    .subscription-option-container {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    .subscription-option {
+        background-color: #fff;
+        border-radius: 10px;
+        padding: 10px;
+        flex: 1;
+        margin: 5px;
+        margin-bottom: 10px;
+        box-shadow: 0px 0px 10px rgba(108, 92, 231, 0.15);
+        transition: transform 0.15s ease;
+        min-width: 125px;
+    }
+
+    .subscription-option:hover {
+        transform: translateY(-2.5px);
+        cursor: pointer;
+    }
+
+    .subscription-option h3 {
+        color: #6c5ce7;
+        font-size: 12px;
+        margin-bottom: 5px;
+    }
+
+    .subscription-option p {
+        font-size: 9px;
+        line-height: 0.75;
+        font-family: 'Helvetica', sans-serif;
+        font-weight: 150;
+    }
+
+    /* Estilos para la sección de Estadísticas de Usuarios */
+    .user-stats {
+        text-align: center;
+        background-color: #f9f9ff;
+        padding: 10px;
+        border-radius: 10px;
+        box-shadow: 0px 0px 10px rgba(108, 92, 231, 0.15);
+    }
+
+    .user-stats h2 {
+        color: #6c5ce7;
+        font-size: 15px;
+        margin-bottom: 10px;
+    }
+
+    .stats-container {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .chart-container {
+        max-width: 200px;
+        margin-bottom: 10px;
+        padding: 10px;
+        flex: 1 0 200px;
+        max-width: 200px;
+    }
+
+    .stats-info {
+        margin-left: 25px;
+        max-width: 100px;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .stat-item {
+        background-color: #fff;
+        border-radius: 10px;
+        padding: 10px;
+        margin-bottom: 5px;
+        box-shadow: 0px 0px 10px rgba(108, 92, 231, 0.15);
+        border: 0.5px solid #c9a5f5;
+        /* Elimina el min-width y agrega max-width */
+        max-width: 125px;
+        max-height: 125px;
+        flex: 1 0 calc(25% - 5px);
+    }
+
+    .stat-item h3 {
+        color: #6c5ce7;
+        font-size: 10px;
+    }
+
+    .stat-item p {
+        font-size: 9px;
+        line-height: 0.8;
+        color: #555;
+        font-family: 'Helvetica Neue', Arial, sans-serif;
+        font-weight: 150;
+        margin-bottom: 0;
+    }
+}

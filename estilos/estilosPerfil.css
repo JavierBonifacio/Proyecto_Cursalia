@@ -1,0 +1,434 @@
+body {
+    background-color: #b0bbd281; 
+    color: #000000;
+}
+
+.profile-container {
+    margin: 50px auto;
+    margin-top: 10%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 30px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.profile-section {
+    background: #fff; 
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    width: 30%;
+    transition: all 0.3s ease;
+    position: relative; 
+}
+
+.profile-section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+.profile-section h2 {
+    margin-bottom: 10px;
+    margin-left: 20%;
+}
+
+.personal-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.profile-image-container {
+    position: absolute; 
+    top: 0;
+    right: 20px; 
+}
+
+.profile-image {
+    margin-top: 20px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    overflow: hidden; 
+}
+
+#imgPerfil {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+.info-item {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+
+.label {
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.label {
+    margin-left: 10px;
+}
+
+.icon {
+    color: #000; 
+    background: #b0a3ff; 
+    border-radius: 50%;
+    padding: 8px;
+    margin-right: 10px;
+    transition: transform 0.3s ease;
+}
+
+.icon i {
+    font-size: 20px;
+}
+
+.icon:hover {
+    transform: rotate(360deg);
+}
+
+.profile-section:hover .info-item {
+    transform: translateX(10px);
+}
+
+.actions {
+    margin-top: 20px;
+    text-align: center;
+    display: flex;
+}
+
+.actions .edit-profile,
+.actions .delete-account,
+.actions .cancelar_suscripcion{
+    flex: 1; 
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center; 
+    line-height: 1;
+    max-width: 150px; 
+    margin: 5px; 
+}
+
+.actions .edit-profile img,
+.actions .delete-account img,
+.actions .cancelar_suscripcion img{
+    width: 30px; 
+    height: 30px;
+    margin-right: 5px; 
+    margin-left: 10px;
+}
+
+.actions img {
+    max-width: 30px;
+    height: auto;
+}
+
+.edit-profile, .delete-account, .cancelar_suscripcion {
+    flex: 1; 
+    background-color: #6E7BFF; 
+    color: #fff; 
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.edit-profile:hover, .delete-account:hover,.cancelar_suscripcion:hover {
+    background-color: #7E87FF; 
+}
+
+#edit-form {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    background: #fff; 
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    width: 60%; 
+    height: 900px;
+    margin: 50px auto;
+    transition: all 0.3s ease;
+    position: relative; 
+}
+
+#edit-form:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+#edit-form .column1 {
+    float: left;
+    min-width: 45%; /* Ajusta el ancho de cada columna */
+    margin: 10px;
+    
+}
+
+#edit-form .column2 {
+    float: right;
+    min-width: 45%;
+    margin: 10px;
+}
+
+#edit-form label {
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+#edit-form input[type="text"],
+#edit-form input[type="email"],
+#edit-form input[type="date"],
+#edit-form input[type="tel"],
+#edit-form textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    resize: none;
+}
+
+#edit-form textarea {
+    height: 100px;
+}
+
+#edit-form input[type="submit"] {
+    font-weight: bold;
+    background-color:#b7bcfa ;
+    border-radius: 10px;
+    border: solid 1px #a3a9ff;
+    height: 50px;
+    margin-top: 120px;
+}
+
+#edit-form input[type="submit"]:hover {
+    background-color: #a3a9ff;
+    cursor: pointer;
+}
+
+/* Media Query para pantallas más pequeñas que 600px de ancho */
+@media only screen and (max-width: 600px) {
+    /* Estilos generales */
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #b0bbd281; 
+        color: #000000;
+    }
+
+    .profile-container {
+        margin: 25px auto;
+        margin-top: 5%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        gap: 15px;
+        padding: 10px;
+        border-radius: 5px;
+    }
+
+    .profile-section {
+        background: #fff; 
+        padding: 10px;
+        border-radius: 5px;
+        box-shadow: 0 0 5px rgba(0, 0, 0, 0.15);
+        width: 15%;
+        transition: all 0.15s ease;
+        position: relative; 
+    }
+
+    .profile-section:hover {
+        transform: translateY(-2.5px);
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .profile-section h2 {
+        margin-bottom: 5px;
+        margin-left: 10%;
+    }
+
+    .personal-info {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .profile-image-container {
+        position: absolute; 
+        top: 0;
+        right: 10px; 
+    }
+
+    .profile-image {
+        margin-top: 10px;
+        width: 50px;
+        height: 50px;
+        border-radius: 25%;
+        overflow: hidden; 
+    }
+
+    #imgPerfil {
+        width: 100%;
+        height: 100%;
+        object-fit: cover; 
+    }
+
+    .info-item {
+        margin-bottom: 7.5px;
+        display: flex;
+        align-items: center;
+        transition: transform 0.15s ease;
+    }
+
+    .label {
+        font-weight: bold;
+        margin-right: 5px;
+    }
+
+    .label {
+        margin-left: 5px;
+    }
+
+    .icon {
+        color: #000; 
+        background: #b0a3ff; 
+        border-radius: 25%;
+        padding: 4px;
+        margin-right: 5px;
+        transition: transform 0.15s ease;
+    }
+
+    .icon i {
+        font-size: 10px;
+    }
+
+    .icon:hover {
+        transform: rotate(180deg);
+    }
+
+    .profile-section:hover .info-item {
+        transform: translateX(5px);
+    }
+
+    .actions {
+        margin-top: 10px;
+        text-align: center;
+        display: flex;
+    }
+
+    .actions .edit-profile,
+    .actions .delete-account,
+    .actions .cancelar_suscripcion{
+        flex: 1; 
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center; 
+        line-height: 1;
+        max-width: 75px; 
+        margin: 2.5px; 
+    }
+
+    .actions .edit-profile img,
+    .actions .delete-account img,
+    .actions .cancelar_suscripcion img{
+        width: 15px; 
+        height: 15px;
+        margin-right: 2.5px; 
+        margin-left: 5px;
+    }
+
+    .actions img {
+        max-width: 15px;
+        height: auto;
+    }
+
+    .edit-profile, .delete-account, .cancelar_suscripcion {
+        flex: 1; 
+        background-color: #6E7BFF; 
+        color: #fff; 
+        border: none;
+        border-radius: 2.5px;
+        padding: 5px 10px;
+        cursor: pointer;
+        transition: background-color 0.15s ease;
+    }
+
+    .edit-profile:hover, .delete-account:hover,.cancelar_suscripcion:hover {
+        background-color: #7E87FF; 
+    }
+
+    #edit-form {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        background: #fff; 
+        padding: 10px;
+        border-radius: 5px;
+        box-shadow: 0 0 5px rgba(0, 0, 0, 0.15);
+        width: 30%; 
+        height: 450px;
+        margin: 25px auto;
+        transition: all 0.15s ease;
+        position: relative; 
+    }
+
+    #edit-form:hover {
+        transform: translateY(-2.5px);
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    #edit-form .column1 {
+        float: left;
+        min-width: 22.5%; /* Ajusta el ancho de cada columna */
+        margin: 5px;
+        
+    }
+
+    #edit-form .column2 {
+        float: right;
+        min-width: 22.5%;
+        margin: 5px;
+    }
+
+    #edit-form label {
+        display: block;
+        margin-top: 10px;
+        margin-bottom: 2.5px;
+        font-weight: bold;
+    }
+
+    #edit-form input[type="text"],
+    #edit-form input[type="email"],
+    #edit-form input[type="date"],
+    #edit-form input[type="tel"],
+    #edit-form textarea {
+        width: 100%;
+        padding: 5px;
+        border-radius: 2.5px;
+        border: 0.5px solid #ccc;
+        resize: none;
+    }
+
+    #edit-form textarea {
+        height: 50px;
+    }
+
+    #edit-form input[type="submit"] {
+        font-weight: bold;
+        background-color:#b7bcfa ;
+        border-radius: 5px;
+        border: solid 0.5px #a3a9ff;
+        height: 25px;
+        margin-top: 60px;
+    }
+
+    #edit-form input[type="submit"]:hover {
+        background-color: #a3a9ff;
+        cursor: pointer;
+    }
+}
